@@ -3,8 +3,8 @@
 import tkinter as tk
 from tkinter import filedialog
 import os
-# 'ali': {'orderdetail': {'item': 'keyboard','quantity': 1,'price': 1000 },
-#     'contactdetail': {'user name': 'ali','cordinate': (1000,200),'OrderPlaced': '22-10-23'}}
+# 'customer_01': {'orderdetail': {'item': 'keyboard','quantity': 1,'price': 1000 },
+#     'contactdetail': {'user name': 'customer_01','cordinate': (1000,200),'OrderPlaced': '22-10-23'}}
 class InputWindow(tk.Frame):
     def __init__(self, master=None):
         super().__init__(master)
@@ -141,7 +141,7 @@ input_window = InputWindow(master=root)
 #runt he main event loop
 input_window.mainloop()
 raw_data = []
-# raw_data=[['Name', "['omer', 'ail']\n"], ['item', "['ball', 'bat']\n"], ['quantity', "['1', '1']\n"], ['price', "['200', '250']\n"], ['username', "['omer', 'ali']\n"], ['coordinate', "['lahore', 'karachi']\n"], ['OrderPlaced', "['15-7-21', '12-12-21']\n"]]
+# raw_data=[['Name', "['customer_02', 'customer_01']\n"], ['item', "['ball', 'bat']\n"], ['quantity', "['1', '1']\n"], ['price', "['200', '250']\n"], ['username', "['customer_02', 'customer_01']\n"], ['coordinate', "['lahore', 'karachi']\n"], ['OrderPlaced', "['15-7-21', '12-12-21']\n"]]
 with open("input_data2_0.txt", "r") as f:
     for line in f:
         if line != " " and line != '\n':
@@ -167,7 +167,7 @@ def clearingout(lst):
             forone.append(e)
         forall.append(forone)
     # print(forall)
-#  'ali': {'orderdetail': {'item': 'keyboard','quantity': 1,'price': 1000 }, 'contactdetail': {'user name': 'ali','cordinate': (1000,200),'address': 'gulshan','date to be delivered': '22-10-23'}
+#  'customer_01': {'orderdetail': {'item': 'keyboard','quantity': 1,'price': 1000 }, 'contactdetail': {'user name': 'customer_01','cordinate': (1000,200),'address': 'gulshan','date to be delivered': '22-10-23'}
 
     for name in names:
         orderdetail= {}
@@ -188,18 +188,18 @@ def clearingout(lst):
     return user_data
 user_data = (clearingout(raw_data))
 
-# user_data={'ali': {'orderdetail': {'item': 'keyboard','quantity': 1,'price': 1000 }, 'contactdetail': {'user name': 'ali','cordinate': (1000,200),'address': 'gulshan','date to be delivered': '22-10-23'}},
-#          'omer': {'orderdetail': {'item': 'football','quantity': 1,'price': 800}, 'contactdetail': {'user name': 'omer', 'cordinate':(350,170),'address': 'jauhar','date to be delivered': '17-9-23'}},
-#          'akber': {'orderdetail': {'item': '2nd Edition Histroy book','quantity': 1,'price': 1200}, 'contactdetail': {'user name': 'akber', 'cordinate':(800,300),'address': 'garden','date to be delivered': '11-5-23'}},
-#          'ahsan': {'orderdetail': {'item': 'S22 phone','quantity': 1,'price': 850}, 'contactdetail': {'user name': 'ahsan', 'cordinate':(360,690),'address': 'buffer zone','date to be delivered': '11-11-23'}},
-#          'arif': {'orderdetail': {'item': 'Gamingkeyboard','quantity': 1,'price': 1150}, 'contactdetail': {'user name': 'arif', 'cordinate': (1000,400),'address': 'new karachi','date to be delivered': '21-4-23' }}, 
-#          'muhib': {'orderdetail': {'item': 'football','quantity': 5,'price': 5000}, 'contactdetail': {'user name': 'muhib', 'cordinate':(540,680),'address': 'cantt','date to be delivered': '14-6-23'}}, 
-#          'bilal': {'orderdetail': {'item': 'story book','quantity': 1,'price': 200}, 'contactdetail': {'user name': 'bilal', 'cordinate':(1100,900),'address': 'DHA','date to be delivered': '12-7-23'}},
-#          'amir': {'orderdetail': {'item': 'Nokia phone','quantity': 1,'price': 450}, 'contactdetail': {'user name': 'amir', 'cordinate':(310,400),'address': 'nazimabad','date to be delivered': '23-4-23'}},
-#          'umer': {'orderdetail': {'item': 'light bulb','quantity': 1,'price': 120}, 'contactdetail': {'user name': 'umer', 'cordinate':(340,870),'address': 'liyari','date to be delivered': '15-5-23'}},
-#          'uzair': {'orderdetail': {'item': 'table','quantity': 1,'price': 320}, 'contactdetail': {'user name': 'uzair', 'cordinate':(470,820),'address': 'sharahefaisal','date to be delivered': '17-6-23'}},
-#          'anees': {'orderdetail': {'item': 'sofa','quantity': 1,'price': 20000}, 'contactdetail': {'user name': 'anees', 'cordinate':(380,840),'address': 'golimar','date to be delivered': '1-6-23'}},
-#          'salman': {'orderdetail': {'item': 'fan','quantity': 1,'price': 4500}, 'contactdetail': {'user name': 'uzair', 'cordinate':(470,820),'address': 'GHQ','date to be delivered': '9-6-23'}}}
+# user_data={'customer_01': {'orderdetail': {'item': 'keyboard','quantity': 1,'price': 1000 }, 'contactdetail': {'user name': 'customer_01','cordinate': (1000,200),'address': 'gulshan','date to be delivered': '22-10-23'}},
+#          'customer_02': {'orderdetail': {'item': 'football','quantity': 1,'price': 800}, 'contactdetail': {'user name': 'customer_02', 'cordinate':(350,170),'address': 'jauhar','date to be delivered': '17-9-23'}},
+#          'customer_03': {'orderdetail': {'item': '2nd Edition Histroy book','quantity': 1,'price': 1200}, 'contactdetail': {'user name': 'customer_03', 'cordinate':(800,300),'address': 'garden','date to be delivered': '11-5-23'}},
+#          'customer_04': {'orderdetail': {'item': 'S22 phone','quantity': 1,'price': 850}, 'contactdetail': {'user name': 'customer_04', 'cordinate':(360,690),'address': 'buffer zone','date to be delivered': '11-11-23'}},
+#          'customer_05': {'orderdetail': {'item': 'Gamingkeyboard','quantity': 1,'price': 1150}, 'contactdetail': {'user name': 'customer_05', 'cordinate': (1000,400),'address': 'new karachi','date to be delivered': '21-4-23' }}, 
+#          'customer_06': {'orderdetail': {'item': 'football','quantity': 5,'price': 5000}, 'contactdetail': {'user name': 'customer_06', 'cordinate':(540,680),'address': 'cantt','date to be delivered': '14-6-23'}}, 
+#          'customer_07': {'orderdetail': {'item': 'story book','quantity': 1,'price': 200}, 'contactdetail': {'user name': 'customer_07', 'cordinate':(1100,900),'address': 'DHA','date to be delivered': '12-7-23'}},
+#          'customer_08': {'orderdetail': {'item': 'Nokia phone','quantity': 1,'price': 450}, 'contactdetail': {'user name': 'customer_08', 'cordinate':(310,400),'address': 'nazimabad','date to be delivered': '23-4-23'}},
+#          'customer_09': {'orderdetail': {'item': 'light bulb','quantity': 1,'price': 120}, 'contactdetail': {'user name': 'customer_09', 'cordinate':(340,870),'address': 'liyari','date to be delivered': '15-5-23'}},
+#          'customer_10': {'orderdetail': {'item': 'table','quantity': 1,'price': 320}, 'contactdetail': {'user name': 'customer_10', 'cordinate':(470,820),'address': 'sharahefaisal','date to be delivered': '17-6-23'}},
+#          'customer_11': {'orderdetail': {'item': 'sofa','quantity': 1,'price': 20000}, 'contactdetail': {'user name': 'customer_11', 'cordinate':(380,840),'address': 'golimar','date to be delivered': '1-6-23'}},
+#          'customer_12': {'orderdetail': {'item': 'fan','quantity': 1,'price': 4500}, 'contactdetail': {'user name': 'customer_10', 'cordinate':(470,820),'address': 'GHQ','date to be delivered': '9-6-23'}}}
 
 
 import math
@@ -233,7 +233,7 @@ square = w.create_rectangle(1200,100, 1800, 400, fill="red")
 
 
 nodes=[]
-riderdata = {'name': 'hamad', 'coordinate': (100, 100)}
+riderdata = {'name': 'rider_01', 'coordinate': (100, 100)}
 edges_users = [['golimar','GHQ'], ['GHQ','DHA'], ['golimar','lasbela'], ['new karachi','lasbela'],['liyari','buffer zone'] ,['cantt','sharahefaisal'],['nazimabad','garden'],['buffer zone','garden'],['jauhar','DHA'],['jauhar','cantt'],['golimar','liyari'],['shahrahefaisal','clifton'],['gulshan','new karachi'], ['buffer zone','FB area'], ['buffer zone','gulberg'], ['FB area','clifton'], ['jauhar','clifton'], ['gulberg','new karachi'], ['clifton','new karachi'], ['new karachi','DHA'], ['jauhar','gulberg'], ['clifton','DHA'], ['DHA','saddar'], ['saddar','garden'], ['garden','gulshan'], ['garden','new karachi'], ['golimar', 'new karachi'], ['saddar', 'korangi'], ['FB area', 'DHA'], ['north karachi', 'saddar'], ['gulshan', 'clifton'], ['saddar', 'liyaari'], ['clifton', 'korangi'], ['orangi town', 'garden'], ['clifton', 'nazimabad'], ['korangi', 'jauhar'], ['lyari', 'garden']]
 nodedata = {}
 
