@@ -23,7 +23,7 @@ Steps to run the code:
 8. The shortest path will be automatically opened in a new window while the input window will be closed. 
 9. And there you go, most optimum path to rach every customer on first come first basis.
 
-By Ghufran And Bilwal.
+By me and my partner.
 
 ---
 
@@ -31,7 +31,7 @@ By Ghufran And Bilwal.
 
 ### About the Project
 
-This is a group project by Ghufran and Bilwal for the Data Structures and Algorithms course. It is a Python application with a Tkinter interface that records delivery orders, sorts them by the date they were placed, and draws the delivery route between customer locations in Karachi.
+This is a group project by me and my partner for the Data Structures and Algorithms course. It is a Python application with a Tkinter interface that records delivery orders, sorts them by the date they were placed, and draws the delivery route between customer locations in Karachi.
 
 I am maintaining the documentation in this repository so that the project is easier to run and understand.
 
